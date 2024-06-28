@@ -1,3 +1,6 @@
+# 改配置
+我的工程里面这些都已经配好了, 不需要动了
+
 gradle.properties配置文件调整后如下：
 ```
 # 避免影响其他项目
@@ -42,6 +45,7 @@ repositories {
 同时，我们需要注释以下的配置，因为在Gradle构建v5.2.6.RELEASE版本的Spring源码时，相应的jar包可能下载不到了，如果不注释掉的话可能会导致Gradle构建失败，这个坑大家需要注意下：
 ![image](https://github.com/jdxia/spring/assets/23069626/6ab176b1-1f87-4cd9-8fb9-3b6fc18d7642)
 
+# 编译
 在工程目录下运行 ./gradlew :spring-oxm:compileTestJava 等待差不多 3 分钟。如果无法科学网上，则会出现网络错误
 
 然后编译, 编译有一定的顺序的
@@ -57,3 +61,10 @@ repositories {
 ![image](https://github.com/jdxia/spring/assets/23069626/cd057fda-4742-4ab4-aa4b-d7ffa5054d93)
 
 ![image](https://github.com/jdxia/spring/assets/23069626/a88d4169-400a-4fdc-8283-9001653f7d11)
+
+# 测试目录
+有个spring-demo的模块是我搭建的, 可以调试spring.
+
+spring-demo的test是我手写模拟mybatis和spring整合的
+
+spring-webmvc里面的test目录, 里面的com.study里面是mvc的测试, 可以在那打断点调试
