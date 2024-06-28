@@ -68,3 +68,13 @@ repositories {
 spring-demo的test是我手写模拟mybatis和spring整合的
 
 spring-webmvc里面的test目录, 里面的com.study里面是mvc的测试, 可以在那打断点调试
+
+# 一些资料
+
+https://www.yuque.com/renyong-jmovm/spring
+
+https://www.yuque.com/books/share/5f19528d-d89b-4b69-a7bd-9f436a2dd734
+如果要密码才能访问的话, 密码是rxka
+
+https://blog.csdn.net/wts563540/article/details/126685935
+
