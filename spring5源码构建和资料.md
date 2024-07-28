@@ -48,7 +48,6 @@ repositories {
 # 编译
 记得使用jdk8
 在工程目录下运行 ./gradlew :spring-oxm:compileTestJava 等待差不多 3 分钟。如果无法科学网上，则会出现网络错误
-然后执行 ./gradlew :spring-core:compileTestJava
 
 然后编译, 编译有一定的顺序的
 * spring-core
@@ -58,6 +57,17 @@ repositories {
 * spring-aspects
 * spring-aop
 * spring-tx
+
+```
+./gradlew :spring-core:compileTestJava
+./gradlew :spring-oxm:compileTestJava
+./gradlew :spring-context:compileTestJava
+./gradlew :spring-beans:compileTestJava
+./gradlew :spring-aspects:compileTestJava
+./gradlew :spring-aop:compileTestJava
+./gradlew :spring-tx:compileTestJava
+
+```
 
 编译用Tasks-other-compileTestJava
 ![image](https://github.com/jdxia/spring/assets/23069626/cd057fda-4742-4ab4-aa4b-d7ffa5054d93)
