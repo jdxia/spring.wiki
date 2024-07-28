@@ -46,7 +46,9 @@ repositories {
 ![image](https://github.com/jdxia/spring/assets/23069626/6ab176b1-1f87-4cd9-8fb9-3b6fc18d7642)
 
 # 编译
+记得使用jdk8
 在工程目录下运行 ./gradlew :spring-oxm:compileTestJava 等待差不多 3 分钟。如果无法科学网上，则会出现网络错误
+然后执行 ./gradlew :spring-core:compileTestJava
 
 然后编译, 编译有一定的顺序的
 * spring-core
