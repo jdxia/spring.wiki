@@ -45,6 +45,14 @@ repositories {
 同时，我们需要注释以下的配置，因为在Gradle构建v5.2.6.RELEASE版本的Spring源码时，相应的jar包可能下载不到了，如果不注释掉的话可能会导致Gradle构建失败，这个坑大家需要注意下：
 ![image](https://github.com/jdxia/spring/assets/23069626/6ab176b1-1f87-4cd9-8fb9-3b6fc18d7642)
 
+# checkstyle去除
+<img width="1126" alt="image" src="https://github.com/user-attachments/assets/e0923024-9d3f-492f-a306-96b7bf9f7505">
+
+<img width="1072" alt="image" src="https://github.com/user-attachments/assets/f8854c32-1e8a-4f9a-bf47-3ddc7598394c">
+
+<img width="1242" alt="image" src="https://github.com/user-attachments/assets/923e7e19-3cc3-493b-b0c6-c2d82eaf7998">
+
+
 # 编译
 记得使用jdk8执行
 
@@ -69,6 +77,18 @@ repositories {
 ./gradlew :spring-tx:compileTestJava
 
 ```
+
+最后编译整个的
+```
+./gradlew build -x checkstyleMain -x checkstyleTest -x checkstyleNohttp -x test
+```
+
+安装到本地maven仓库
+skipDocs 属性将跳过 "文档 "和 "发布 "任务（通常是文档的 javadoc、kdoc 和 zip 工件）
+```
+./gradlew publishToMavenLocal -PskipDocs 
+```
+
 
 编译用Tasks-other-compileTestJava
 ![image](https://github.com/jdxia/spring/assets/23069626/cd057fda-4742-4ab4-aa4b-d7ffa5054d93)
