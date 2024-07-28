@@ -83,13 +83,6 @@ repositories {
 ./gradlew build -x checkstyleMain -x checkstyleTest -x checkstyleNohttp -x test
 ```
 
-安装到本地maven仓库
-skipDocs 属性将跳过 "文档 "和 "发布 "任务（通常是文档的 javadoc、kdoc 和 zip 工件）
-```
-./gradlew publishToMavenLocal -PskipDocs 
-```
-
-
 编译用Tasks-other-compileTestJava
 ![image](https://github.com/jdxia/spring/assets/23069626/cd057fda-4742-4ab4-aa4b-d7ffa5054d93)
 
@@ -102,14 +95,6 @@ spring-demo的test是我手写模拟mybatis和spring整合的
 
 spring-webmvc里面的test目录, 里面的com.study里面是mvc的测试, 可以在那打断点调试
 
-# 源码点击是jar包的话
-<img width="1486" alt="image" src="https://github.com/user-attachments/assets/9aeceac1-74a8-4a49-9f32-e9de4337dc3a">
-
-<img width="767" alt="image" src="https://github.com/user-attachments/assets/0c9c2e7f-24e4-44d9-94c4-ebdc13cc7ae4">
-
-<img width="461" alt="image" src="https://github.com/user-attachments/assets/dbc606df-77ab-430a-a3e2-1fbb8c1750f6">
-
-就可以了
 # 一些资料
 
 https://www.yuque.com/renyong-jmovm/spring
