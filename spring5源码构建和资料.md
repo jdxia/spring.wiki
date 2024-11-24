@@ -57,6 +57,19 @@ repositories {
 
 <img width="1245" alt="image" src="https://github.com/user-attachments/assets/36936a10-193c-419a-a41a-45a9743d3fc7">
 
+# idea运行
+这是额外的方式, 和上面不一样
+![image](https://github.com/user-attachments/assets/e1f1b383-d45a-4133-a420-cc46499f76ba)
+
+mac 是
+```
+distributionUrl=file://////opt/homebrew/opt/gradle/libexec/gradle-8.11.1-bin.zip
+```
+然后 idea 设置
+![image](https://github.com/user-attachments/assets/698cf48c-20b3-4818-a1ac-ef14e371860e)
+
+![image](https://github.com/user-attachments/assets/19577ac3-7673-4fc8-a11e-dd5e56cf9dd2)
+
 
 # 编译
 记得使用jdk8执行
