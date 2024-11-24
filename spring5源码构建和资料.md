@@ -45,7 +45,8 @@ repositories {
 同时，我们需要注释以下的配置，因为在Gradle构建v5.2.6.RELEASE版本的Spring源码时，相应的jar包可能下载不到了，如果不注释掉的话可能会导致Gradle构建失败，这个坑大家需要注意下：
 ![image](https://github.com/jdxia/spring/assets/23069626/6ab176b1-1f87-4cd9-8fb9-3b6fc18d7642)
 
-![image](https://github.com/user-attachments/assets/d596db75-df2f-48d8-a9e7-6115ed5d999c)
+<img width="1065" alt="image" src="https://github.com/user-attachments/assets/aa842101-a906-459d-981c-24f7b763ab28">
+
 
 # checkstyle去除
 <img width="1126" alt="image" src="https://github.com/user-attachments/assets/e0923024-9d3f-492f-a306-96b7bf9f7505">
@@ -53,6 +54,8 @@ repositories {
 <img width="1072" alt="image" src="https://github.com/user-attachments/assets/f8854c32-1e8a-4f9a-bf47-3ddc7598394c">
 
 <img width="1242" alt="image" src="https://github.com/user-attachments/assets/923e7e19-3cc3-493b-b0c6-c2d82eaf7998">
+
+<img width="1245" alt="image" src="https://github.com/user-attachments/assets/36936a10-193c-419a-a41a-45a9743d3fc7">
 
 
 # 编译
