@@ -58,6 +58,8 @@ repositories {
 <img width="1245" alt="image" src="https://github.com/user-attachments/assets/36936a10-193c-419a-a41a-45a9743d3fc7">
 
 # idea运行
+参考: https://blog.csdn.net/java_lyvee/article/details/107300648
+
 这是额外的方式, 和上面不一样
 ![image](https://github.com/user-attachments/assets/e1f1b383-d45a-4133-a420-cc46499f76ba)
 
