@@ -47,6 +47,10 @@ repositories {
 
 <img width="1065" alt="image" src="https://github.com/user-attachments/assets/aa842101-a906-459d-981c-24f7b763ab28">
 
+去掉这个"-Werror"
+
+![image](https://github.com/user-attachments/assets/771f6837-475c-442b-aed9-fd645fb55db4)
+
 
 # checkstyle去除
 <img width="1126" alt="image" src="https://github.com/user-attachments/assets/e0923024-9d3f-492f-a306-96b7bf9f7505">
